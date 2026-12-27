@@ -11,6 +11,8 @@
 
 </div>
 
+![Terminal recording of minishell: pipes, a heredoc, a variable, redirections, exit status 127 and a syntax error](docs/demo.gif)
+
 ---
 
 ## 📖 About
